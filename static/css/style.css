@@ -1,0 +1,20 @@
+.container{
+    background-color: beige;
+}
+
+.imagen {
+    width: 100px;
+    height: 100px;
+    margin-right: 50px;
+}
+
+.btn-success img {
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: 150px;
+}
+
+.btn-success {
+    text-align: center;
+}
